@@ -1,5 +1,12 @@
 {
-  "stable": null,
+  "stable": {
+    "versionCode": 115,
+    "versionName": "1.0.1",
+    "mandatory": false,
+    "changelog": "Invoices show your shop's own details. Greeting is now Ram Ram. Cloud sync fixed for the vehicle list.",
+    "sha256": "907ff177b985b86c0fc5fe6e49b8f1bcd518f2fb2c51fc28b1212d2496fbab68",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.0.1/autade-STORE001-1.0.1.apk"
+  },
   "beta": {
     "versionCode": 115,
     "versionName": "1.0.1",
