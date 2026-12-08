@@ -8,12 +8,12 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.0.1/autade-STORE001-1.0.1.apk"
   },
   "beta": {
-    "versionCode": 117,
-    "versionName": "1.1.1",
+    "versionCode": 118,
+    "versionName": "1.1.2",
     "mandatory": false,
-    "changelog": "Clearer invoice text. One complete backup, saved in Autade Cloud automatically. Forgot password on the lock screen.",
-    "sha256": "2688d6ab0026fec45460ca2469226f6bd036cc345abb8cb9f656bed3e3537aac",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.1.1/autade-STORE001-1.1.1.apk"
+    "changelog": "Automatic backup fixed. Loyalty points removed. Splash screen back to the spinning logo.",
+    "sha256": "b56790abd2834d8f279fa8a1554af5a31057a54043a21d11c9951afc6a1cdec5",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.1.2/autade-STORE001-1.1.2.apk"
   },
   "config": {
     "allowedDeviceIds": [],
