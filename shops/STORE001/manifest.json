@@ -8,12 +8,12 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.0.1/autade-STORE001-1.0.1.apk"
   },
   "beta": {
-    "versionCode": 115,
-    "versionName": "1.0.1",
+    "versionCode": 116,
+    "versionName": "1.1.0",
     "mandatory": false,
-    "changelog": "Invoices show your shop's own details. Greeting is now Ram Ram. Cloud sync fixed for the vehicle list.",
-    "sha256": "907ff177b985b86c0fc5fe6e49b8f1bcd518f2fb2c51fc28b1212d2496fbab68",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.0.1/autade-STORE001-1.0.1.apk"
+    "changelog": "Messages from Autade arrive instantly. Automatic backup at 5 PM and 10 PM, saved safely online.",
+    "sha256": "3993fa37196c853f22be557c1d7b36cc47f76b13d9916c0b375232dd56ac5c18",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.1.0/autade-STORE001-1.1.0.apk"
   },
   "config": {
     "allowedDeviceIds": [],
