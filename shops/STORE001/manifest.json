@@ -1,12 +1,12 @@
 {
   "stable": null,
   "beta": {
-    "versionCode": 106,
-    "versionName": "0.3.0",
+    "versionCode": 112,
+    "versionName": "0.4.0",
     "mandatory": false,
-    "changelog": "Version 0.3.0",
-    "sha256": "de10546a8f43a06224ab46a032f69d24a8b4f800262499791469f9092f91f4d1",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v0.3.0/autade-STORE001-0.3.0.apk"
+    "changelog": "Clearer screens and wording, return and udhaar fixes, staff can use their own phones, safer phone sign-in",
+    "sha256": "029a651f56d8a85a0b19c337fca57068b76eb17108b8be7629bb7c6988dc7c1c",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v0.4.0/autade-STORE001-0.4.0.apk"
   },
   "config": {
     "allowedDeviceIds": [],
