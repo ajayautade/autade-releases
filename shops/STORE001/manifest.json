@@ -8,12 +8,12 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.0.1/autade-STORE001-1.0.1.apk"
   },
   "beta": {
-    "versionCode": 119,
-    "versionName": "1.1.3",
+    "versionCode": 120,
+    "versionName": "1.2.0",
     "mandatory": false,
-    "changelog": "Delete messages or clear them all. Automatic backup fixed. Loyalty points removed.",
-    "sha256": "9fc5b812df1b1d43aaf7070ad8efd8a3c768cec05463f688e71164935da67e8f",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.1.3/autade-STORE001-1.1.3.apk"
+    "changelog": "Send bill on WhatsApp right after saving; Autade Cloud status on dashboard; download progress on a new phone; day summary at 10 PM; clearer error messages",
+    "sha256": "0b87556010b74823077be6c890a02856f0b1661c4d013652abe27f2da7d30bce",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.2.0/autade-STORE001-1.2.0.apk"
   },
   "config": {
     "allowedDeviceIds": [],
