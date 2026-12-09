@@ -8,12 +8,12 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.0.1/autade-STORE001-1.0.1.apk"
   },
   "beta": {
-    "versionCode": 120,
-    "versionName": "1.2.0",
+    "versionCode": 121,
+    "versionName": "1.2.1",
     "mandatory": false,
-    "changelog": "Send bill on WhatsApp right after saving; Autade Cloud status on dashboard; download progress on a new phone; day summary at 10 PM; clearer error messages",
-    "sha256": "0b87556010b74823077be6c890a02856f0b1661c4d013652abe27f2da7d30bce",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.2.0/autade-STORE001-1.2.0.apk"
+    "changelog": "Owner can delete a bill or quotation (stock and money put back, record kept for GST)",
+    "sha256": "00fd71dfa53d565d1feaf230ba17a3755db612eb42c299766f077f6e21ee48df",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.2.1/autade-STORE001-1.2.1.apk"
   },
   "config": {
     "allowedDeviceIds": [],
