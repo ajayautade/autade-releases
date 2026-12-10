@@ -8,12 +8,12 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.4.0/autade-STORE001-1.4.0.apk"
   },
   "beta": {
-    "versionCode": 123,
-    "versionName": "1.4.0",
+    "versionCode": 124,
+    "versionName": "1.5.0",
     "mandatory": false,
-    "changelog": "Bills in Marathi (Settings \u2192 \u092e\u0930\u093e\u0920\u0940 \u092c\u093f\u0932); automatic backup made more reliable",
-    "sha256": "244de478057cf3a42a80faa5d82ff6cad069387e093f56d4c32dae128a2798a0",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.4.0/autade-STORE001-1.4.0.apk"
+    "changelog": "Owner signature on bills; cash/UPI totals no longer go negative after deleting a bill; udhaar in the day summary fixed",
+    "sha256": "1d277bcea13d3c51a1a69f414163753db874849ceee32ebe47f1fefc2660246c",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.5.0/autade-STORE001-1.5.0.apk"
   },
   "config": {
     "allowedDeviceIds": [],
