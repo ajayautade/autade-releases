@@ -8,12 +8,12 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.0.1/autade-STORE001-1.0.1.apk"
   },
   "beta": {
-    "versionCode": 121,
-    "versionName": "1.2.1",
+    "versionCode": 122,
+    "versionName": "1.3.0",
     "mandatory": false,
-    "changelog": "Owner can delete a bill or quotation (stock and money put back, record kept for GST)",
-    "sha256": "00fd71dfa53d565d1feaf230ba17a3755db612eb42c299766f077f6e21ee48df",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.2.1/autade-STORE001-1.2.1.apk"
+    "changelog": "Win back customers on WhatsApp; Tally export; read supplier bill from a photo; open your shop's figures on a computer",
+    "sha256": "a07be632e8564d1be957168d02028c36289a8cff759d87b84e35f58ae3ab0f5e",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.3.0/autade-STORE001-1.3.0.apk"
   },
   "config": {
     "allowedDeviceIds": [],
