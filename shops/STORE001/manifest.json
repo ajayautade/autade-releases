@@ -8,12 +8,12 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.4.0/autade-STORE001-1.4.0.apk"
   },
   "beta": {
-    "versionCode": 124,
-    "versionName": "1.5.0",
+    "versionCode": 125,
+    "versionName": "1.5.1",
     "mandatory": false,
-    "changelog": "Owner signature on bills; cash/UPI totals no longer go negative after deleting a bill; udhaar in the day summary fixed",
-    "sha256": "1d277bcea13d3c51a1a69f414163753db874849ceee32ebe47f1fefc2660246c",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.5.0/autade-STORE001-1.5.0.apk"
+    "changelog": "Scan the number plate to start a bill; automatic backup fixed",
+    "sha256": "a57b2eda3400071c1e7a27143aebe33acdcc0c3859caec84cdfd4d14a423aae3",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.5.1/autade-STORE001-1.5.1.apk"
   },
   "config": {
     "allowedDeviceIds": [],
