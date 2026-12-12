@@ -1,11 +1,11 @@
 {
   "stable": {
-    "versionCode": 127,
-    "versionName": "1.7.0",
+    "versionCode": 128,
+    "versionName": "1.8.0",
     "mandatory": false,
-    "changelog": "Owner can delete a customer once nothing is owed (bills keep the name; a new bill on the same number brings the customer back). Open on computer now shows the new address autade-owner.pages.dev, where the owner can see everything: bills, stock, customers, purchases, reports, GST and more.",
-    "sha256": "92e95e0da9c23d1a8148b2651015627c85bad26354dd8226f64b552ef397b0eb",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.7.0/autade-STORE001-1.7.0.apk"
+    "changelog": "Behind-the-scenes support for subscription plans (everything stays free and switched on). A reminder banner if a subscription payment is ever due. Supplier bill reading falls back to the phone's own reader when not included.",
+    "sha256": "5e2682b2e3d6c288984f80366b9e0e823d47e7d23c4c51875c9a84768b4b746f",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
     "versionCode": 128,
