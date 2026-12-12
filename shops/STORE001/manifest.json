@@ -8,12 +8,12 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.4.0/autade-STORE001-1.4.0.apk"
   },
   "beta": {
-    "versionCode": 125,
-    "versionName": "1.5.1",
+    "versionCode": 126,
+    "versionName": "1.6.0",
     "mandatory": false,
-    "changelog": "Scan the number plate to start a bill; automatic backup fixed",
-    "sha256": "a57b2eda3400071c1e7a27143aebe33acdcc0c3859caec84cdfd4d14a423aae3",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.5.1/autade-STORE001-1.5.1.apk"
+    "changelog": "Tyre finder by car/bike name; read supplier bills from a photo; shop logo on bills; WhatsApp automatic (when set up)",
+    "sha256": "6eb26026a6eea47d9a99526f8a8649c6e2668e596888c53f3187d2309261acfb",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.6.0/autade-STORE001-1.6.0.apk"
   },
   "config": {
     "allowedDeviceIds": [],
