@@ -1,11 +1,11 @@
 {
   "stable": {
-    "versionCode": 126,
-    "versionName": "1.6.0",
+    "versionCode": 127,
+    "versionName": "1.7.0",
     "mandatory": false,
-    "changelog": "Tyre finder by car/bike name; read supplier bills from a photo; shop logo on bills; WhatsApp automatic (when set up)",
-    "sha256": "6eb26026a6eea47d9a99526f8a8649c6e2668e596888c53f3187d2309261acfb",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.6.0/autade-STORE001-1.6.0.apk"
+    "changelog": "Owner can delete a customer once nothing is owed (bills keep the name; a new bill on the same number brings the customer back). Open on computer now shows the new address autade-owner.pages.dev, where the owner can see everything: bills, stock, customers, purchases, reports, GST and more.",
+    "sha256": "92e95e0da9c23d1a8148b2651015627c85bad26354dd8226f64b552ef397b0eb",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.7.0/autade-STORE001-1.7.0.apk"
   },
   "beta": {
     "versionCode": 127,
