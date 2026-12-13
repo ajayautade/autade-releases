@@ -8,12 +8,12 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "versionCode": 128,
-    "versionName": "1.8.0",
+    "versionCode": 129,
+    "versionName": "1.9.0",
     "mandatory": false,
-    "changelog": "Behind-the-scenes support for subscription plans (everything stays free and switched on). A reminder banner if a subscription payment is ever due. Supplier bill reading falls back to the phone's own reader when not included.",
-    "sha256": "5e2682b2e3d6c288984f80366b9e0e823d47e7d23c4c51875c9a84768b4b746f",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
+    "changelog": "Plate and sidewall scanning: smoother, camera turns off when closed, no more closing of the app. Dashboard shows udhaar received today and cash in the drawer. New bill: last customers and recently sold tyres one tap away. What each supplier charged for a tyre (item page and new report). Clearer grey text.",
+    "sha256": "61dc7a47fd068674b65397b8cc5faa1ddc3dbc0c4c8f484d541a41519edf98b5",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.9.0/autade-STORE001-1.9.0.apk"
   },
   "config": {
     "allowedDeviceIds": [],
