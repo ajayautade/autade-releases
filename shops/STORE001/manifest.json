@@ -8,12 +8,12 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "versionCode": 129,
-    "versionName": "1.9.0",
+    "versionCode": 130,
+    "versionName": "1.10.0",
     "mandatory": false,
-    "changelog": "Plate and sidewall scanning: smoother, camera turns off when closed, no more closing of the app. Dashboard shows udhaar received today and cash in the drawer. New bill: last customers and recently sold tyres one tap away. What each supplier charged for a tyre (item page and new report). Clearer grey text.",
-    "sha256": "61dc7a47fd068674b65397b8cc5faa1ddc3dbc0c4c8f484d541a41519edf98b5",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.9.0/autade-STORE001-1.9.0.apk"
+    "changelog": "Hold a bill and continue it later. Udhaar: note the date a customer promised to pay, and see how old the oldest due is. Customer timeline. Bills list: quick dates, totals and load more. Cash received and change to return. Sort stock by price or quantity. Search the menu and pin shortcuts. Backups: 7 copies kept on the phone and in the cloud. Also includes everything from 1.9.0.",
+    "sha256": "c689a63ddebe8529bd4022885e131af14239b1ab98189c275a62e143f111a07e",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.10.0/autade-STORE001-1.10.0.apk"
   },
   "config": {
     "allowedDeviceIds": [],
