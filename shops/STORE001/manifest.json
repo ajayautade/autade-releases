@@ -8,13 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "sourceCommit": "d5a7b6e84e63119150c4828b0f874a4b68d1aea0",
-    "versionCode": 133,
-    "versionName": "1.12.0",
+    "sourceCommit": "c9c0c8ab79e319e120b8c1bfd2c0d9b081b63748",
+    "versionCode": 134,
+    "versionName": "1.13.0",
     "mandatory": false,
-    "changelog": "Add hook and sticker weights in New Bill \u2192 Alignment & balancing. Enter grams, adjust rates and see each charge separately on the invoice.",
-    "sha256": "632bc9b20326a1ee4dd29e9545422a0ae42c67ed8ae37387b4b669d7fa3bac05",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.12.0/autade-STORE001-1.12.0.apk"
+    "changelog": "Marathi and Hindi print on Bluetooth printers. Walk-in cash bills without a mobile number. New items start at 18% GST. Clearer Marathi and Hindi text. Voice search in Marathi and Hindi. WhatsApp bills show paid and due. Setup wizard for new shops and a getting-started list. Import customers, udhaar, suppliers and items from Excel (CSV). Help and support. Warranty claim photos and history. Oldest DOT tyres suggested first. Fleet monthly statement and vehicle tyre history. Staff and fitter sales report. Big New bill and Udhaar today on the dashboard. Reports in Marathi and Hindi.",
+    "sha256": "60fed094691d20585408a0debbefa2a919b5c835f83c1f27e7f0132a91323d0c",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.13.0/autade-STORE001-1.13.0.apk"
   },
   "config": {
     "allowedDeviceIds": [],
