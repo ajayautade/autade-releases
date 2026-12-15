@@ -8,13 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "sourceCommit": "c9c0c8ab79e319e120b8c1bfd2c0d9b081b63748",
-    "versionCode": 134,
-    "versionName": "1.13.0",
+    "sourceCommit": "052a94c4169b82d37de334a1db5a9c35ec00b049",
+    "versionCode": 135,
+    "versionName": "1.13.1",
     "mandatory": false,
-    "changelog": "Marathi and Hindi print on Bluetooth printers. Walk-in cash bills without a mobile number. New items start at 18% GST. Clearer Marathi and Hindi text. Voice search in Marathi and Hindi. WhatsApp bills show paid and due. Setup wizard for new shops and a getting-started list. Import customers, udhaar, suppliers and items from Excel (CSV). Help and support. Warranty claim photos and history. Oldest DOT tyres suggested first. Fleet monthly statement and vehicle tyre history. Staff and fitter sales report. Big New bill and Udhaar today on the dashboard. Reports in Marathi and Hindi.",
-    "sha256": "60fed094691d20585408a0debbefa2a919b5c835f83c1f27e7f0132a91323d0c",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.13.0/autade-STORE001-1.13.0.apk"
+    "changelog": "Fixed: Tyre finder closed the app when opening some vehicles (for example Verna, Ertiga). Each tyre size now shows once. Includes everything in 1.13.0.",
+    "sha256": "96b212f1d667ae474aa952ecaa2c2618f9b1102d0372ecf664326d181b2c215d",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.13.1/autade-STORE001-1.13.1.apk"
   },
   "config": {
     "allowedDeviceIds": [],
