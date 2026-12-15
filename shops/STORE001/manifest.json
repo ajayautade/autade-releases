@@ -8,12 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "versionCode": 130,
-    "versionName": "1.10.0",
+    "sourceCommit": "ddd7ed64995274de6142e56f261018cfa937bccd",
+    "versionCode": 132,
+    "versionName": "1.11.0",
     "mandatory": false,
-    "changelog": "Hold a bill and continue it later. Udhaar: note the date a customer promised to pay, and see how old the oldest due is. Customer timeline. Bills list: quick dates, totals and load more. Cash received and change to return. Sort stock by price or quantity. Search the menu and pin shortcuts. Backups: 7 copies kept on the phone and in the cloud. Also includes everything from 1.9.0.",
-    "sha256": "c689a63ddebe8529bd4022885e131af14239b1ab98189c275a62e143f111a07e",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.10.0/autade-STORE001-1.10.0.apk"
+    "changelog": "Refreshed menus and billing, improved stock and credit controls, new reports, encrypted backups and sync diagnostics.",
+    "sha256": "6cdf80cb575460b55725d843b24598be1e395f15157fb9b3b6c8bbc6ec0a8407",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.11.0/autade-STORE001-1.11.0.apk"
   },
   "config": {
     "allowedDeviceIds": [],
