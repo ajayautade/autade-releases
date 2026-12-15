@@ -8,13 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "sourceCommit": "052a94c4169b82d37de334a1db5a9c35ec00b049",
-    "versionCode": 135,
-    "versionName": "1.13.1",
+    "sourceCommit": "bb326904289f9626090545a58b58d56d4adfd530",
+    "versionCode": 136,
+    "versionName": "1.13.2",
     "mandatory": false,
-    "changelog": "Fixed: Tyre finder closed the app when opening some vehicles (for example Verna, Ertiga). Each tyre size now shows once. Includes everything in 1.13.0.",
-    "sha256": "96b212f1d667ae474aa952ecaa2c2618f9b1102d0372ecf664326d181b2c215d",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.13.1/autade-STORE001-1.13.1.apk"
+    "changelog": "Bill PDF: the shop logo is now sharp and clear. Bill PDF files now start with the shop name, for example Sundhardhan_Tyres_and_Wheel_Alignment_S1_26-27_0008.pdf. Includes everything in 1.13.1.",
+    "sha256": "9a86a42f0bf9b822dc72f7eb300b178b7649e5f4f902431ff3591c85275148ab",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.13.2/autade-STORE001-1.13.2.apk"
   },
   "config": {
     "allowedDeviceIds": [],
