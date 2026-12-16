@@ -8,13 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "sourceCommit": "cd771f16ff7c09a1233a1e9cb06311f7c6531142",
-    "versionCode": 139,
-    "versionName": "1.13.4",
+    "sourceCommit": "db85aaed4300446905319c8d3bebef07e59a1491",
+    "versionCode": 140,
+    "versionName": "1.13.5",
     "mandatory": false,
-    "changelog": "New Autade System app icon and startup video with sound. Tap Skip to go straight to the app.",
-    "sha256": "eae2962d2a204cbdd2228a28e4c8fad31651a9e2e11c07701261e07733d9deeb",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.13.4/autade-STORE001-1.13.4.apk"
+    "changelog": "Faster startup with a 1.8-second Autade logo animation, a subtle sound and a smooth transition into the app.",
+    "sha256": "33d3bab176471833ac196108dccc163fb5998053912ee202f5ffe293ee9964a6",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.13.5/autade-STORE001-1.13.5.apk"
   },
   "config": {
     "allowedDeviceIds": [],
