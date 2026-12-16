@@ -8,13 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "sourceCommit": "742c3273f4b98a3e321ea6020619184440115152",
-    "versionCode": 137,
-    "versionName": "1.13.3",
+    "sourceCommit": "cd771f16ff7c09a1233a1e9cb06311f7c6531142",
+    "versionCode": 139,
+    "versionName": "1.13.4",
     "mandatory": false,
-    "changelog": "Improved supplier bill photo scanning in Purchases. Retry the same photo, review incomplete rows and check the supplier matched by GSTIN.",
-    "sha256": "84727ba0e94bbaecd589927b522b43f1982832113af732b515696d7d16f561e9",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.13.3/autade-STORE001-1.13.3.apk"
+    "changelog": "New Autade System app icon and startup video with sound. Tap Skip to go straight to the app.",
+    "sha256": "eae2962d2a204cbdd2228a28e4c8fad31651a9e2e11c07701261e07733d9deeb",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.13.4/autade-STORE001-1.13.4.apk"
   },
   "config": {
     "allowedDeviceIds": [],
