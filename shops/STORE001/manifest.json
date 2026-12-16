@@ -8,13 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "sourceCommit": "bb326904289f9626090545a58b58d56d4adfd530",
-    "versionCode": 136,
-    "versionName": "1.13.2",
+    "sourceCommit": "742c3273f4b98a3e321ea6020619184440115152",
+    "versionCode": 137,
+    "versionName": "1.13.3",
     "mandatory": false,
-    "changelog": "Bill PDF: the shop logo is now sharp and clear. Bill PDF files now start with the shop name, for example Sundhardhan_Tyres_and_Wheel_Alignment_S1_26-27_0008.pdf. Includes everything in 1.13.1.",
-    "sha256": "9a86a42f0bf9b822dc72f7eb300b178b7649e5f4f902431ff3591c85275148ab",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.13.2/autade-STORE001-1.13.2.apk"
+    "changelog": "Improved supplier bill photo scanning in Purchases. Retry the same photo, review incomplete rows and check the supplier matched by GSTIN.",
+    "sha256": "84727ba0e94bbaecd589927b522b43f1982832113af732b515696d7d16f561e9",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.13.3/autade-STORE001-1.13.3.apk"
   },
   "config": {
     "allowedDeviceIds": [],
