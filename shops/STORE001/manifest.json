@@ -8,13 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "sourceCommit": "9be3cace33ce5ed74138892bf06aaaf928b30384",
-    "versionCode": 141,
-    "versionName": "1.14.0",
+    "sourceCommit": "db9c4702683e0ef8ef0a859937f981f5ebce50d8",
+    "versionCode": 142,
+    "versionName": "1.14.1",
     "mandatory": false,
-    "changelog": "Inventory long-press actions, vehicle tyre variants, attendance and payroll, invoice preview, WhatsApp review links, purchase stock safeguards and improved number plate scanning.",
-    "sha256": "822919f2617deec6b86b0ea56affecfc46dfd5a33d5f89cd118b6aec01b11e71",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.14.0/autade-STORE001-1.14.0.apk"
+    "changelog": "New Bill and Tyre Finder now show 83 variant groups across 33 models, with year and wheel details. Older vehicle sizes are marked for verification.",
+    "sha256": "33490fc9fd74320c5899cbcd7326d39e9630a388ea8873027ca869273866c390",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.14.1/autade-STORE001-1.14.1.apk"
   },
   "config": {
     "allowedDeviceIds": [],
