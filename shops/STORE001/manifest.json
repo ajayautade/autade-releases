@@ -8,13 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "sourceCommit": "db85aaed4300446905319c8d3bebef07e59a1491",
-    "versionCode": 140,
-    "versionName": "1.13.5",
+    "sourceCommit": "9be3cace33ce5ed74138892bf06aaaf928b30384",
+    "versionCode": 141,
+    "versionName": "1.14.0",
     "mandatory": false,
-    "changelog": "Faster startup with a 1.8-second Autade logo animation, a subtle sound and a smooth transition into the app.",
-    "sha256": "33d3bab176471833ac196108dccc163fb5998053912ee202f5ffe293ee9964a6",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.13.5/autade-STORE001-1.13.5.apk"
+    "changelog": "Inventory long-press actions, vehicle tyre variants, attendance and payroll, invoice preview, WhatsApp review links, purchase stock safeguards and improved number plate scanning.",
+    "sha256": "822919f2617deec6b86b0ea56affecfc46dfd5a33d5f89cd118b6aec01b11e71",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.14.0/autade-STORE001-1.14.0.apk"
   },
   "config": {
     "allowedDeviceIds": [],
