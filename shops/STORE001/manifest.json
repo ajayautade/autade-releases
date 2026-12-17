@@ -8,13 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "sourceCommit": "aa1945faddf57b66fc147ba1f4164a1e8801df73",
-    "versionCode": 144,
-    "versionName": "1.14.2",
+    "sourceCommit": "342b1bef805105d27b4f3fa93cbbff69c2b07de6",
+    "versionCode": 145,
+    "versionName": "1.14.3",
     "mandatory": false,
-    "changelog": "Better purchase bill review and scanning. Stock now needs a cost price. Quicker invoice sharing and customer shortcuts. Includes everything in 1.14.1.",
-    "sha256": "73b54cd2327f078e09eee33f2f8e15503ffedfbf037e15b06f72d7054a1024ff",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.14.2/autade-STORE001-1.14.2.apk"
+    "changelog": "Shop name in capital letters on bills. Bill lines show size and model first, with the brand below. WhatsApp sends the bill PDF; Send as SMS opens the Messages app with the bill and Google review link. Shop address, phone and Google review link are managed by Autade System.",
+    "sha256": "a8517440ed860eff3923b594d5b891e03f7d11d8833ea6473929aee46e9a665a",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.14.3/autade-STORE001-1.14.3.apk"
   },
   "config": {
     "allowedDeviceIds": [],
