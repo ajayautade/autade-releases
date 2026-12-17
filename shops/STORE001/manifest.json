@@ -8,13 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "sourceCommit": "342b1bef805105d27b4f3fa93cbbff69c2b07de6",
-    "versionCode": 145,
-    "versionName": "1.14.3",
+    "sourceCommit": "07a3bf742d238c4f1c981144c87d8f44b9370dec",
+    "versionCode": 146,
+    "versionName": "1.14.4",
     "mandatory": false,
-    "changelog": "Shop name in capital letters on bills. Bill lines show size and model first, with the brand below. WhatsApp sends the bill PDF; Send as SMS opens the Messages app with the bill and Google review link. Shop address, phone and Google review link are managed by Autade System.",
-    "sha256": "a8517440ed860eff3923b594d5b891e03f7d11d8833ea6473929aee46e9a665a",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.14.3/autade-STORE001-1.14.3.apk"
+    "changelog": "Salary and wages: set a daily wage per employee, see days worked, advances and payments for the month and the net payable. Remove an employee while keeping past attendance and salary records. Includes everything in 1.14.3.",
+    "sha256": "30efdeca85f786a33377e8e3a941c1f4851abe47c7328767c73ff3c653e21b47",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.14.4/autade-STORE001-1.14.4.apk"
   },
   "config": {
     "allowedDeviceIds": [],
