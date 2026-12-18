@@ -8,13 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "sourceCommit": "07a3bf742d238c4f1c981144c87d8f44b9370dec",
-    "versionCode": 146,
-    "versionName": "1.14.4",
+    "sourceCommit": "55310537b459a2c71bb7f9f1d790b09f8d2ac5af",
+    "versionCode": 147,
+    "versionName": "1.14.5",
     "mandatory": false,
-    "changelog": "Salary and wages: set a daily wage per employee, see days worked, advances and payments for the month and the net payable. Remove an employee while keeping past attendance and salary records. Includes everything in 1.14.3.",
-    "sha256": "30efdeca85f786a33377e8e3a941c1f4851abe47c7328767c73ff3c653e21b47",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.14.4/autade-STORE001-1.14.4.apk"
+    "changelog": "New: accounting journal and trial balance, finance hub, bank reconciliation, bill editing, warehouses and stock transfers, fleet contracts, quote requests and campaigns, customer portal, tyre passport, tyre compare, supplier analytics and bill photo clean-up. Fixes: customers synced from older phones, journal totals across phones, editing a bill that sold the last tyre, repeated tyre fitments. Faster app start and bill saving. Includes everything in 1.14.4.",
+    "sha256": "7df390d46029e93f2d765408f133a781f678485d7a04ab016b299eb739441a59",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.14.5/autade-STORE001-1.14.5.apk"
   },
   "config": {
     "allowedDeviceIds": [],
