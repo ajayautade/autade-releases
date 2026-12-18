@@ -8,13 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "sourceCommit": "55310537b459a2c71bb7f9f1d790b09f8d2ac5af",
-    "versionCode": 147,
-    "versionName": "1.14.5",
+    "sourceCommit": "2bb6f03ce26f7b85efe6b4f0a10dc39c947ab7fe",
+    "versionCode": 148,
+    "versionName": "1.14.6",
     "mandatory": false,
-    "changelog": "New: accounting journal and trial balance, finance hub, bank reconciliation, bill editing, warehouses and stock transfers, fleet contracts, quote requests and campaigns, customer portal, tyre passport, tyre compare, supplier analytics and bill photo clean-up. Fixes: customers synced from older phones, journal totals across phones, editing a bill that sold the last tyre, repeated tyre fitments. Faster app start and bill saving. Includes everything in 1.14.4.",
-    "sha256": "7df390d46029e93f2d765408f133a781f678485d7a04ab016b299eb739441a59",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.14.5/autade-STORE001-1.14.5.apk"
+    "changelog": "Day close: edit or delete an expense, edit the opening cash and correct a closed day (owner). Attendance: simple words for the month, and a calendar to mark or change any day. Bill weights show the rate before grams. Includes everything in 1.14.5.",
+    "sha256": "946d6c8c3075f92b6e2260c13ca141a7e1b3e491274a8995efdd37524eda4ceb",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.14.6/autade-STORE001-1.14.6.apk"
   },
   "config": {
     "allowedDeviceIds": [],
