@@ -8,13 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "sourceCommit": "a2466b3d7d99a9d93e0dfdb1c937f5b0ec18aa5a",
-    "versionCode": 149,
-    "versionName": "1.14.7",
+    "sourceCommit": "2cb7a7d05ddd9fcb5fab067f2bf9db68c1e33246",
+    "versionCode": 150,
+    "versionName": "1.15.0",
     "mandatory": false,
-    "changelog": "Faster startup and unified light/dark colors. Attendance: Mark all present, Undo snackbar, row calendar button, localized PDF salary slip. Wheel jobs: Waiting/In progress/Done/Billed workflow, status filter, reminder button, +/- degree toggle, DB v22 index. Billing: one-tap quick service chips and remembered payment mode & fitter. Inventory: Group by size toggle. Reports: 7-day sales & top tyre sizes charts. Global search: employees & wheel jobs. Open on computer: Copy full link button. Owner web colors matched to app.",
-    "sha256": "83e065d1eb447ce031c62ee657cbcfabbb5d8d1b62f6642c97860054f0e85e18",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.14.7/autade-STORE001-1.14.7.apk"
+    "changelog": "New analytics charts and reports, refreshed dashboard and navigation, billing and invoice improvements, and smoother screen transitions.",
+    "sha256": "419942ee8f8d6ab45831afafa23a318229b7046c115b8422de255a9e72004899",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.15.0/autade-STORE001-1.15.0.apk"
   },
   "config": {
     "allowedDeviceIds": [],
