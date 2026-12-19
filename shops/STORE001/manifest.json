@@ -8,13 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "sourceCommit": "2bb6f03ce26f7b85efe6b4f0a10dc39c947ab7fe",
-    "versionCode": 148,
-    "versionName": "1.14.6",
+    "sourceCommit": "a2466b3d7d99a9d93e0dfdb1c937f5b0ec18aa5a",
+    "versionCode": 149,
+    "versionName": "1.14.7",
     "mandatory": false,
-    "changelog": "Day close: edit or delete an expense, edit the opening cash and correct a closed day (owner). Attendance: simple words for the month, and a calendar to mark or change any day. Bill weights show the rate before grams. Includes everything in 1.14.5.",
-    "sha256": "946d6c8c3075f92b6e2260c13ca141a7e1b3e491274a8995efdd37524eda4ceb",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.14.6/autade-STORE001-1.14.6.apk"
+    "changelog": "Faster startup and unified light/dark colors. Attendance: Mark all present, Undo snackbar, row calendar button, localized PDF salary slip. Wheel jobs: Waiting/In progress/Done/Billed workflow, status filter, reminder button, +/- degree toggle, DB v22 index. Billing: one-tap quick service chips and remembered payment mode & fitter. Inventory: Group by size toggle. Reports: 7-day sales & top tyre sizes charts. Global search: employees & wheel jobs. Open on computer: Copy full link button. Owner web colors matched to app.",
+    "sha256": "83e065d1eb447ce031c62ee657cbcfabbb5d8d1b62f6642c97860054f0e85e18",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.14.7/autade-STORE001-1.14.7.apk"
   },
   "config": {
     "allowedDeviceIds": [],
