@@ -8,13 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "sourceCommit": "2cb7a7d05ddd9fcb5fab067f2bf9db68c1e33246",
-    "versionCode": 150,
-    "versionName": "1.15.0",
+    "sourceCommit": "24cd6fabbcbb4a5b02fc7566266f271c7432256b",
+    "versionCode": 151,
+    "versionName": "1.16.0",
     "mandatory": false,
-    "changelog": "New analytics charts and reports, refreshed dashboard and navigation, billing and invoice improvements, and smoother screen transitions.",
-    "sha256": "419942ee8f8d6ab45831afafa23a318229b7046c115b8422de255a9e72004899",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.15.0/autade-STORE001-1.15.0.apk"
+    "changelog": "New bill designs: choose from 6 designs with a full preview in Shop settings. Shop settings screen redesigned. Customer care: groups, wishes, follow-ups, cheques and day book. Key numbers and an extra chart under every report. Owner website: delete and repeat bills, customer advance, barcode labels.",
+    "sha256": "13e139002a96e9c155d0fc29ad80c227f0ceb6db85cce934176fc9e1ca5eaca6",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.16.0/autade-STORE001-1.16.0.apk"
   },
   "config": {
     "allowedDeviceIds": [],
