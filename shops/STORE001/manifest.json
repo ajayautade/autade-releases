@@ -8,13 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "sourceCommit": "bac0522a85a1e7b683daf78af7eec3daa69d4b15",
-    "versionCode": 154,
-    "versionName": "1.18.0",
+    "sourceCommit": "54c057492a1bd86cfd2bc894037069288c082f49",
+    "versionCode": 155,
+    "versionName": "1.19.0",
     "mandatory": false,
-    "changelog": "Speak the bill also fills the customer's name, mobile, vehicle number and model. Bills on WhatsApp always carry the PDF. Bank transfer as a payment mode when making a bill. Light truck, van and pickup sizes like 195/80 D15, 155D12 LT and 185/80 R14C now save. Tyre catalogue: search by brand, model or size, with 140+ more models including MRF, Apollo, CEAT and JK van, pickup and light truck tyres.",
-    "sha256": "41010edbeaf0162b0027719c8acff2908a4c426fa18598fd291c8b5cf45b67fe",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.18.0/autade-STORE001-1.18.0.apk"
+    "changelog": "Take a photo of a supplier bill from Add product: every line is read, check and correct anything, then it all comes into stock. Change how a saved bill was paid: Cash, UPI, Card, Bank, a split or udhaar. Tyre catalogue: 136 more models from MRF, Apollo, CEAT, JK, Goodyear, Bridgestone, Michelin, Yokohama, Continental and TVS Eurogrip.",
+    "sha256": "e6cb44a59cd40ecf43c77eb04c0ab4b5574d02adf543ba3ec2370f893082daa8",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.19.0/autade-STORE001-1.19.0.apk"
   },
   "config": {
     "allowedDeviceIds": [],
