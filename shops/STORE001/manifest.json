@@ -8,13 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "sourceCommit": "24cd6fabbcbb4a5b02fc7566266f271c7432256b",
-    "versionCode": 151,
-    "versionName": "1.16.0",
+    "sourceCommit": "f4a31da9171937f40630b7fac796e9f7b0d212ca",
+    "versionCode": 152,
+    "versionName": "1.17.0",
     "mandatory": false,
-    "changelog": "New bill designs: choose from 6 designs with a full preview in Shop settings. Shop settings screen redesigned. Customer care: groups, wishes, follow-ups, cheques and day book. Key numbers and an extra chart under every report. Owner website: delete and repeat bills, customer advance, barcode labels.",
-    "sha256": "13e139002a96e9c155d0fc29ad80c227f0ceb6db85cce934176fc9e1ca5eaca6",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.16.0/autade-STORE001-1.16.0.apk"
+    "changelog": "Fast stock entry: type or scan supplier bills, new tyres added from bill lines, margin fill. Bigger tyre catalogue with more vehicles. Voice billing and a business assistant in Marathi, Hindi, Hinglish and English. Tap charts and reports for details, sort tables, and feel haptic feedback across the app.",
+    "sha256": "cd1568c99f0ad0d6f8a38a740bf6242376ce76f26d8bd0aa1f2530be9e38bda1",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.17.0/autade-STORE001-1.17.0.apk"
   },
   "config": {
     "allowedDeviceIds": [],
