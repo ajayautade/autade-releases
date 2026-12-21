@@ -8,13 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "sourceCommit": "f4a31da9171937f40630b7fac796e9f7b0d212ca",
-    "versionCode": 152,
-    "versionName": "1.17.0",
+    "sourceCommit": "e1f6bfe47d6847737d9b049812573f82e4331a98",
+    "versionCode": 153,
+    "versionName": "1.17.1",
     "mandatory": false,
-    "changelog": "Fast stock entry: type or scan supplier bills, new tyres added from bill lines, margin fill. Bigger tyre catalogue with more vehicles. Voice billing and a business assistant in Marathi, Hindi, Hinglish and English. Tap charts and reports for details, sort tables, and feel haptic feedback across the app.",
-    "sha256": "cd1568c99f0ad0d6f8a38a740bf6242376ce76f26d8bd0aa1f2530be9e38bda1",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.17.0/autade-STORE001-1.17.0.apk"
+    "changelog": "WhatsApp bills open the customer's chat with the number filled in, even for customers not saved in the phone.",
+    "sha256": "fb95ccd97d136f1b3aaef899d9bcf9149df9795c58a770eaf84d33c9d68d422f",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.17.1/autade-STORE001-1.17.1.apk"
   },
   "config": {
     "allowedDeviceIds": [],
