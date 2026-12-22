@@ -8,13 +8,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
   },
   "beta": {
-    "sourceCommit": "54c057492a1bd86cfd2bc894037069288c082f49",
-    "versionCode": 155,
-    "versionName": "1.19.0",
+    "sourceCommit": "648de45c9d266b8f9bd9e05fcc2ccccf23826108",
+    "versionCode": 156,
+    "versionName": "1.19.1",
     "mandatory": false,
-    "changelog": "Take a photo of a supplier bill from Add product: every line is read, check and correct anything, then it all comes into stock. Change how a saved bill was paid: Cash, UPI, Card, Bank, a split or udhaar. Tyre catalogue: 136 more models from MRF, Apollo, CEAT, JK, Goodyear, Bridgestone, Michelin, Yokohama, Continental and TVS Eurogrip.",
-    "sha256": "e6cb44a59cd40ecf43c77eb04c0ab4b5574d02adf543ba3ec2370f893082daa8",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.19.0/autade-STORE001-1.19.0.apk"
+    "changelog": "Tyre catalogue: 118 more tractor, truck, two-wheeler and car sizes to pick from. Includes everything in 1.19.0.",
+    "sha256": "175f7507ed7225fe6e8b9bb7dbb7cf05ab402d77e0ebd6c1a5069abbe041d8c7",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.19.1/autade-STORE001-1.19.1.apk"
   },
   "config": {
     "allowedDeviceIds": [],
