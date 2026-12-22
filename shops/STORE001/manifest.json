@@ -1,11 +1,12 @@
 {
   "stable": {
-    "versionCode": 128,
-    "versionName": "1.8.0",
+    "sourceCommit": "648de45c9d266b8f9bd9e05fcc2ccccf23826108",
+    "versionCode": 156,
+    "versionName": "1.19.1",
     "mandatory": false,
-    "changelog": "Behind-the-scenes support for subscription plans (everything stays free and switched on). A reminder banner if a subscription payment is ever due. Supplier bill reading falls back to the phone's own reader when not included.",
-    "sha256": "5e2682b2e3d6c288984f80366b9e0e823d47e7d23c4c51875c9a84768b4b746f",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.8.0/autade-STORE001-1.8.0.apk"
+    "changelog": "Tyre catalogue: 118 more tractor, truck, two-wheeler and car sizes to pick from. Includes everything in 1.19.0.",
+    "sha256": "175f7507ed7225fe6e8b9bb7dbb7cf05ab402d77e0ebd6c1a5069abbe041d8c7",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.19.1/autade-STORE001-1.19.1.apk"
   },
   "beta": {
     "sourceCommit": "648de45c9d266b8f9bd9e05fcc2ccccf23826108",
