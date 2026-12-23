@@ -9,13 +9,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.19.1/autade-STORE001-1.19.1.apk"
   },
   "beta": {
-    "sourceCommit": "f64d34fb1ee429afa14831d54edc3bc836119a0f",
-    "versionCode": 157,
-    "versionName": "1.20.0",
+    "sourceCommit": "79555a5ba91c30f10e70127fe8e158d8e5d5fd52",
+    "versionCode": 158,
+    "versionName": "1.21.0",
     "mandatory": false,
-    "changelog": "Add stock faster: take a photo of the supplier's bill and save everything at once, or add many sizes of one model together. Cancel or correct a purchase. Edit prices, racks and low-stock levels in the list. Stop a stock count and go on later. Goods arrived: turn an order into stock. Import old data from Excel. See how many days each employee was present in a month.",
-    "sha256": "d0380590beb373b40d675387abe212142f6557bfb5ec244b03d1847b90048ba5",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.20.0/autade-STORE001-1.20.0.apk"
+    "changelog": "WhatsApp now sends only the bill or quotation PDF, in one tap. Quotations can have any tyre brand, model and size, in stock or not. Easier corrections to paid bills, old udhaar shown while billing, add several items at once, expenses any time, short or extra shown at day close, wheel jobs can be changed later, quicker sync and a shorter menu.",
+    "sha256": "300a7e6559f3cb786f2fc53b586c5f6178b8f89dfaa5a526f397337113aab410",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.21.0/autade-STORE001-1.21.0.apk"
   },
   "config": {
     "allowedDeviceIds": [],
