@@ -9,13 +9,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.19.1/autade-STORE001-1.19.1.apk"
   },
   "beta": {
-    "sourceCommit": "79555a5ba91c30f10e70127fe8e158d8e5d5fd52",
-    "versionCode": 158,
-    "versionName": "1.21.0",
+    "sourceCommit": "3e5bc1f6428eaf7afc5b5a9c258bb152dffa2851",
+    "versionCode": 159,
+    "versionName": "1.22.0",
     "mandatory": false,
-    "changelog": "WhatsApp now sends only the bill or quotation PDF, in one tap. Quotations can have any tyre brand, model and size, in stock or not. Easier corrections to paid bills, old udhaar shown while billing, add several items at once, expenses any time, short or extra shown at day close, wheel jobs can be changed later, quicker sync and a shorter menu.",
-    "sha256": "300a7e6559f3cb786f2fc53b586c5f6178b8f89dfaa5a526f397337113aab410",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.21.0/autade-STORE001-1.21.0.apk"
+    "changelog": "Swipe or press and hold bills, customers, stock, attendance, reminders, wheel jobs and the bottom buttons for quick jobs. Employees: weekly off, holidays, paid leave, leave booking, pay everyone, remove and bring back. Quotations: compare tyres, valid till, new quotation from Home. Search inside reports. Update all shop phones together, so salaries match.",
+    "sha256": "9968271fad122330b3e29ca1e13c139facbfd33c4d9de9f7bf80ec5f67ba297f",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.22.0/autade-STORE001-1.22.0.apk"
   },
   "config": {
     "allowedDeviceIds": [],
