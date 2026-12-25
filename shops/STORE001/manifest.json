@@ -9,13 +9,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.19.1/autade-STORE001-1.19.1.apk"
   },
   "beta": {
-    "sourceCommit": "3e5bc1f6428eaf7afc5b5a9c258bb152dffa2851",
-    "versionCode": 159,
-    "versionName": "1.22.0",
+    "sourceCommit": "f3ccf2aafeed2e9242928cbbb65ea9ca80400ebc",
+    "versionCode": 160,
+    "versionName": "1.23.0",
     "mandatory": false,
-    "changelog": "Swipe or press and hold bills, customers, stock, attendance, reminders, wheel jobs and the bottom buttons for quick jobs. Employees: weekly off, holidays, paid leave, leave booking, pay everyone, remove and bring back. Quotations: compare tyres, valid till, new quotation from Home. Search inside reports. Update all shop phones together, so salaries match.",
-    "sha256": "9968271fad122330b3e29ca1e13c139facbfd33c4d9de9f7bf80ec5f67ba297f",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.22.0/autade-STORE001-1.22.0.apk"
+    "changelog": "Bills save and open WhatsApp without getting stuck, and counter mode always sends the right bill. Landline and foreign numbers work on bills. New phones connect with a shop code. New shops can sign up in the app. Owners can set a new password with fingerprint or recovery code. Safer sync and backup for big shops. Many small fixes.",
+    "sha256": "474f9845b21bcce10fab980346323b054bd1585bd3029421ec06e9c9dd79f0c3",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.23.0/autade.apk"
   },
   "config": {
     "allowedDeviceIds": [],

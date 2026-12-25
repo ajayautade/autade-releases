@@ -1,0 +1,19 @@
+{
+  "stable": null,
+  "beta": {
+    "sourceCommit": "f3ccf2aafeed2e9242928cbbb65ea9ca80400ebc",
+    "versionCode": 160,
+    "versionName": "1.23.0",
+    "mandatory": false,
+    "changelog": "Bills save and open WhatsApp without getting stuck, and counter mode always sends the right bill. Landline and foreign numbers work on bills. New phones connect with a shop code. New shops can sign up in the app. Owners can set a new password with fingerprint or recovery code. Safer sync and backup for big shops. Many small fixes.",
+    "sha256": "474f9845b21bcce10fab980346323b054bd1585bd3029421ec06e9c9dd79f0c3",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.23.0/autade.apk"
+  },
+  "config": {
+    "allowedDeviceIds": [],
+    "disabledUsers": [],
+    "featureFlags": {
+      "cloudSync": true
+    }
+  }
+}
