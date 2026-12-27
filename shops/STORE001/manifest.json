@@ -1,12 +1,12 @@
 {
   "stable": {
-    "sourceCommit": "648de45c9d266b8f9bd9e05fcc2ccccf23826108",
-    "versionCode": 156,
-    "versionName": "1.19.1",
+    "sourceCommit": "8c938461f7575f9e08f089b5a9e25b8d6dee6a07",
+    "versionCode": 161,
+    "versionName": "1.24.0",
     "mandatory": false,
-    "changelog": "Tyre catalogue: 118 more tractor, truck, two-wheeler and car sizes to pick from. Includes everything in 1.19.0.",
-    "sha256": "175f7507ed7225fe6e8b9bb7dbb7cf05ab402d77e0ebd6c1a5069abbe041d8c7",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.19.1/autade-STORE001-1.19.1.apk"
+    "changelog": "Tyre Passports removed. Five wrong owner PINs lock it for 5 minutes, also after closing the app. Purchase returns, stock transfers and journal entries made on two phones never get the same number. Big totals and long names fit better on small phones. Safer backup and small fixes.",
+    "sha256": "fa2ca5e6e39bbd811f69de0c68ee6a4c66a59c3e749209cd2993aafb0efa7211",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.24.0/autade.apk"
   },
   "beta": {
     "sourceCommit": "8c938461f7575f9e08f089b5a9e25b8d6dee6a07",
