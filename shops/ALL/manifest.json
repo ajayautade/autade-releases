@@ -1,13 +1,13 @@
 {
   "stable": null,
   "beta": {
-    "sourceCommit": "f3ccf2aafeed2e9242928cbbb65ea9ca80400ebc",
-    "versionCode": 160,
-    "versionName": "1.23.0",
+    "sourceCommit": "8c938461f7575f9e08f089b5a9e25b8d6dee6a07",
+    "versionCode": 161,
+    "versionName": "1.24.0",
     "mandatory": false,
-    "changelog": "Bills save and open WhatsApp without getting stuck, and counter mode always sends the right bill. Landline and foreign numbers work on bills. New phones connect with a shop code. New shops can sign up in the app. Owners can set a new password with fingerprint or recovery code. Safer sync and backup for big shops. Many small fixes.",
-    "sha256": "474f9845b21bcce10fab980346323b054bd1585bd3029421ec06e9c9dd79f0c3",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.23.0/autade.apk"
+    "changelog": "Tyre Passports removed. Five wrong owner PINs lock it for 5 minutes, also after closing the app. Purchase returns, stock transfers and journal entries made on two phones never get the same number. Big totals and long names fit better on small phones. Safer backup and small fixes.",
+    "sha256": "fa2ca5e6e39bbd811f69de0c68ee6a4c66a59c3e749209cd2993aafb0efa7211",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.24.0/autade.apk"
   },
   "config": {
     "allowedDeviceIds": [],
