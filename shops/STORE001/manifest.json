@@ -9,13 +9,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.24.0/autade.apk"
   },
   "beta": {
-    "sourceCommit": "d470246f906cc6ff1f3d09c6d5d6a9de28bbe060",
-    "versionCode": 162,
-    "versionName": "1.25.0",
+    "sourceCommit": "70db5e4177f9a4bfbe4eb9d5df9f73b92edd7860",
+    "versionCode": 163,
+    "versionName": "1.26.0",
     "mandatory": false,
-    "changelog": "Owner decides what each staff member can do: own discount limit, own bills only, today only, hidden customer numbers. See what staff did. Job cards and pay per tyre, vehicle service history and reminders, tyre stock by DOT and age, warranty cards, shifts and more reports. Marathi bills keep normal digits. Update every phone of the shop.",
-    "sha256": "4cbfcd07940e353955f5e6be2e2171e849cf978d2b00d5541dab5b36eabdc9db",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.25.0/autade.apk"
+    "changelog": "Mr., Ms. or M/s in front of customers' names on bills and quotations, suggested by itself and changed with one tap. The owner can delete an employee for good; old bills keep the name. What staff did: payments taken no longer count cancelled bills and refunds. Update every phone of the shop.",
+    "sha256": "d22cb74af964975fdbaac3f85c37af59344270c0c542d922bd55024136fdec12",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.26.0/autade.apk"
   },
   "config": {
     "allowedDeviceIds": [],
