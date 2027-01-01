@@ -9,13 +9,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.24.0/autade.apk"
   },
   "beta": {
-    "sourceCommit": "8c938461f7575f9e08f089b5a9e25b8d6dee6a07",
-    "versionCode": 161,
-    "versionName": "1.24.0",
+    "sourceCommit": "d470246f906cc6ff1f3d09c6d5d6a9de28bbe060",
+    "versionCode": 162,
+    "versionName": "1.25.0",
     "mandatory": false,
-    "changelog": "Tyre Passports removed. Five wrong owner PINs lock it for 5 minutes, also after closing the app. Purchase returns, stock transfers and journal entries made on two phones never get the same number. Big totals and long names fit better on small phones. Safer backup and small fixes.",
-    "sha256": "fa2ca5e6e39bbd811f69de0c68ee6a4c66a59c3e749209cd2993aafb0efa7211",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.24.0/autade.apk"
+    "changelog": "Owner decides what each staff member can do: own discount limit, own bills only, today only, hidden customer numbers. See what staff did. Job cards and pay per tyre, vehicle service history and reminders, tyre stock by DOT and age, warranty cards, shifts and more reports. Marathi bills keep normal digits. Update every phone of the shop.",
+    "sha256": "4cbfcd07940e353955f5e6be2e2171e849cf978d2b00d5541dab5b36eabdc9db",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.25.0/autade.apk"
   },
   "config": {
     "allowedDeviceIds": [],
