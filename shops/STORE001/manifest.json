@@ -9,13 +9,13 @@
     "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.24.0/autade.apk"
   },
   "beta": {
-    "sourceCommit": "249ffa9ab81b77d481f588f2bc5e3786406e6a4a",
-    "versionCode": 164,
-    "versionName": "1.26.1",
+    "sourceCommit": "3cdfaa62f68e38f234f7b84f326ff6649daf23e8",
+    "versionCode": 165,
+    "versionName": "1.26.2",
     "mandatory": false,
-    "changelog": "Supplier bill photo: the discount and the bill's own GST are counted. A shop without a GST number sees and saves buying prices with GST. Motorcycle tyres and tubes on a bill are recognised. Sending a second bill on WhatsApp attaches its PDF too. Update every phone of the shop.",
-    "sha256": "89ac3a142d1141b50cb1e37a24271edfcd21b456a97b611a9a7bf9f9d5764d9b",
-    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.26.1/autade.apk"
+    "changelog": "Photo of a supplier bill: without internet the phone now also finds the discount, the GST and the HSN. A purchase without GST no longer shows empty tax lines.",
+    "sha256": "ab76f062758e956f32fdaa17f05a5a00aec21ceb833d1c49e844966ed28fd29d",
+    "apkUrl": "https://github.com/ajayautade/autade-releases/releases/download/v1.26.2/autade.apk"
   },
   "config": {
     "allowedDeviceIds": [],
